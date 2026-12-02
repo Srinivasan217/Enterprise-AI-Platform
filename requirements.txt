@@ -1,0 +1,11 @@
+numpy
+pandas
+openpyxl
+matplotlib
+seaborn
+requests
+python-dotenv
+scikit-learn
+jupyter
+ipykernel
+pytest

@@ -1,0 +1,44 @@
+ENTERPRISE AI PLATFORM - EDA REPORT
+====================================
+
+Customers
+----------------------------------------
+Rows: 2000
+Columns: 14
+Missing values: 6000
+Duplicate rows: 0
+
+Employees
+----------------------------------------
+Rows: 800
+Columns: 7
+Missing values: 0
+Duplicate rows: 0
+
+Sales
+----------------------------------------
+Rows: 8000
+Columns: 8
+Missing values: 0
+Duplicate rows: 0
+
+Support Tickets
+----------------------------------------
+Rows: 3000
+Columns: 8
+Missing values: 0
+Duplicate rows: 0
+
+TOTAL SALES REVENUE
+809,851,620.29
+
+CUSTOMER CHURN RATE
+32.10%
+
+TICKET CATEGORY DISTRIBUTION
+category
+Technical    620
+Delivery     608
+Product      602
+Billing      586
+Account      584
