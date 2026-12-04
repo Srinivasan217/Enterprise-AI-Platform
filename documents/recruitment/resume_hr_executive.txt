@@ -1,0 +1,7 @@
+Name: Casey Brown
+Email: casey.brown@example.com
+Target Role: HR Executive
+Professional Summary: HR professional experienced in recruitment and employee operations.
+Skills: Recruitment, Employee Relations, Excel, HR Operations
+Experience: 2 years coordinating recruitment and employee onboarding.
+Education: Bachelor of Business Administration, 2022

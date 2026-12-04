@@ -1,3 +1,4 @@
+
 numpy
 pandas
 openpyxl
@@ -9,3 +10,20 @@ scikit-learn
 jupyter
 ipykernel
 pytest
+joblib
+xgboost
+torch
+transformers
+sentence-transformers
+pypdf
+python-docx
+pdfplumber
+reportlab
+qdrant-client
+rank-bm25
+fastapi
+uvicorn
+pydantic
+ragas
+datasets
+psycopg2-binary

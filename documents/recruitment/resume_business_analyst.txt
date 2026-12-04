@@ -1,0 +1,7 @@
+Name: Riley Wilson
+Email: riley.wilson@example.com
+Target Role: Business Analyst
+Professional Summary: Business analyst experienced in business intelligence reporting.
+Skills: SQL, Excel, Power BI, Requirements Analysis, Agile
+Experience: 3 years gathering requirements and preparing business reports.
+Education: Bachelor of Commerce, 2021

@@ -1,0 +1,7 @@
+Name: Jordan Lee
+Email: jordan.lee@example.com
+Target Role: Python Developer
+Professional Summary: Backend developer experienced in scalable Python applications.
+Skills: Python, FastAPI, Django, PostgreSQL, REST APIs, Git
+Experience: 4 years developing backend applications and REST APIs.
+Education: Bachelor of Computer Applications, 2020

@@ -1,0 +1,3 @@
+Sales Pipeline Review
+
+Sales managers review open opportunities every week. Each opportunity should have a value, sales stage, expected closure date, next action, and responsible owner. Stalled opportunities require an updated recovery plan.

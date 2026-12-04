@@ -1,1 +1,103 @@
-[]
+
+[
+  {
+    "question": "How many annual leave days do employees receive?",
+    "expected_answer": "Employees receive 20 days of annual leave per calendar year."
+  },
+  {
+    "question": "How early must employees submit annual leave requests?",
+    "expected_answer": "Annual leave requests must be submitted through the HR portal at least five working days before the planned absence."
+  },
+  {
+    "question": "How many unused annual leave days may be carried forward?",
+    "expected_answer": "Up to five unused annual leave days may be carried forward, subject to company policy."
+  },
+  {
+    "question": "How many casual leave days are available annually?",
+    "expected_answer": "Employees receive six casual leave days annually."
+  },
+  {
+    "question": "What is casual leave intended for?",
+    "expected_answer": "Casual leave is intended for personal matters and short-notice needs. Employees should notify their manager and obtain approval wherever practical."
+  },
+  {
+    "question": "How many sick leave days do employees receive annually?",
+    "expected_answer": "Employees receive 10 sick leave days annually."
+  },
+  {
+    "question": "When may medical documentation be requested for sick leave?",
+    "expected_answer": "Medical documentation may be requested for absences exceeding three consecutive working days."
+  },
+  {
+    "question": "What must employees do when leaving the organization?",
+    "expected_answer": "Employees must submit formal notice and complete the exit checklist."
+  },
+  {
+    "question": "What responsibilities do managers have during employee exit?",
+    "expected_answer": "Managers coordinate knowledge transfer and asset return."
+  },
+  {
+    "question": "What activities are included in employee onboarding?",
+    "expected_answer": "New employees complete identity verification, policy acknowledgement, system access setup, and role-specific orientation."
+  },
+  {
+    "question": "How long should managers review new employee onboarding progress?",
+    "expected_answer": "Managers should assign a buddy and review progress during the first 30 days."
+  },
+  {
+    "question": "How should employees communicate unexpected absences?",
+    "expected_answer": "Late arrivals and unexpected absences must be communicated to the reporting manager."
+  },
+  {
+    "question": "How often do performance reviews take place?",
+    "expected_answer": "Performance reviews take place twice each year."
+  },
+  {
+    "question": "What factors are considered in performance reviews?",
+    "expected_answer": "Reviews consider objectives, quality of work, collaboration, communication, and development goals. Employees may provide self-assessments."
+  },
+  {
+    "question": "How can employees request job-related training?",
+    "expected_answer": "Employees may request job-related training through their manager."
+  },
+  {
+    "question": "What criteria are used to evaluate training requests?",
+    "expected_answer": "Training requests are evaluated based on role relevance, business need, availability, and budget."
+  },
+  {
+    "question": "What criteria are assessed during candidate interviews?",
+    "expected_answer": "Interviewers assess relevant skills, experience, communication, and problem-solving using consistent criteria."
+  },
+  {
+    "question": "Who can access candidate resumes and interview records?",
+    "expected_answer": "Candidate resumes and interview records are confidential recruitment information. Access is limited to authorized hiring participants."
+  },
+  {
+    "question": "What steps should support staff follow when handling customer complaints?",
+    "expected_answer": "Support staff should acknowledge complaints, collect relevant details, investigate the issue, communicate progress, and document the resolution."
+  },
+  {
+    "question": "How is customer feedback categorized?",
+    "expected_answer": "Customer feedback is categorized by product, service, usability, and support experience. Recurring issues are shared with the relevant business team."
+  },
+  {
+    "question": "What information must a customer provide for a refund request?",
+    "expected_answer": "Refund requests must include the order reference and reason. Support verifies eligibility against the purchase terms and escalates exceptions to the finance team."
+  },
+  {
+    "question": "What are the rules for accessing customer information?",
+    "expected_answer": "Customer information must only be accessed for legitimate business purposes. Sensitive information should not be included in unnecessary ticket notes."
+  },
+  {
+    "question": "What are the requirements for employee business expense claims?",
+    "expected_answer": "Business expenses must be reasonable, supported by receipts, and submitted within 10 working days. Personal expenses are not reimbursable."
+  },
+  {
+    "question": "What information must supplier invoices contain?",
+    "expected_answer": "Supplier invoices must include supplier details, invoice number, date, purchase reference, and itemized amounts. Finance verifies the details before payment approval."
+  },
+  {
+    "question": "What are the target first response times for support tickets?",
+    "expected_answer": "The target first response time is one hour for critical tickets, four business hours for high-priority tickets, and one business day for normal tickets."
+  }
+]

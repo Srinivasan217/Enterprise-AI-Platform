@@ -1,0 +1,3 @@
+Payment Approval Policy
+
+Payments require appropriate supporting documentation and approval according to the company's authorization matrix. Payment details should be independently verified.

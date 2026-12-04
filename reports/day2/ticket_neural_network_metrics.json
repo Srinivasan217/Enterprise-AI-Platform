@@ -1,0 +1,62 @@
+{
+    "model": "PyTorch Feed-Forward Neural Network",
+    "target": "category",
+    "total_tickets": 3000,
+    "training_tickets": 1920,
+    "validation_tickets": 480,
+    "testing_tickets": 600,
+    "accuracy": 1.0,
+    "weighted_f1": 1.0,
+    "classes": [
+        "Account",
+        "Billing",
+        "Delivery",
+        "Product",
+        "Technical"
+    ],
+    "classification_report": {
+        "Account": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 117.0
+        },
+        "Billing": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 117.0
+        },
+        "Delivery": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 122.0
+        },
+        "Product": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 120.0
+        },
+        "Technical": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 124.0
+        },
+        "accuracy": 1.0,
+        "macro avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 600.0
+        },
+        "weighted avg": {
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1-score": 1.0,
+            "support": 600.0
+        }
+    }
+}

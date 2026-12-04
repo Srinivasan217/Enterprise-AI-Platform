@@ -1,0 +1,3 @@
+Support Knowledge Base Maintenance
+
+Support team leads review knowledge articles quarterly. Articles should include a clear title, issue description, resolution steps, applicable products, and review date. Outdated instructions must be corrected or archived.

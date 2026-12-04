@@ -1,0 +1,3 @@
+Sales Forecasting Guidelines
+
+Sales forecasts use opportunity value, deal stage, expected closure date, and historical conversion rates. Forecasts should be updated weekly.

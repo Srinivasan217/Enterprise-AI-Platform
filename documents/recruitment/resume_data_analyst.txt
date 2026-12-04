@@ -1,0 +1,7 @@
+Name: Alex Morgan
+Email: alex.morgan@example.com
+Target Role: Data Analyst
+Professional Summary: Experienced in business reporting and data visualization.
+Skills: Python, SQL, Excel, Power BI, Pandas, Statistics
+Experience: 3 years as a Data Analyst. Built dashboards and automated reports.
+Education: Bachelor of Science in Statistics, 2021

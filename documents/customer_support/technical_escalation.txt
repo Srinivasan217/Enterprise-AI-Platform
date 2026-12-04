@@ -1,0 +1,3 @@
+Technical Issue Escalation
+
+Issues requiring engineering investigation should include reproduction steps, affected service, error messages, customer impact, and relevant timestamps.

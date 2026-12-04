@@ -1,0 +1,3 @@
+CRM Data Quality Policy
+
+Sales staff must maintain complete and accurate account, contact, opportunity, and activity records. Managers conduct periodic quality reviews.

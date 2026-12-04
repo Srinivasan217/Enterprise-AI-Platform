@@ -1,0 +1,3 @@
+Support Ticket Priority Policy
+
+Critical tickets affect major business operations and require immediate escalation. High priority tickets affect important functions. Normal tickets are handled in the standard queue.

@@ -1,0 +1,3 @@
+Account Access Troubleshooting
+
+For account access issues, verify the customer's identity before initiating password reset or account recovery. Never request or record a customer's password.

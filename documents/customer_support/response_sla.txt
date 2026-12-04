@@ -1,0 +1,3 @@
+Customer Support Response SLA
+
+The target first response time is one hour for critical tickets, four business hours for high-priority tickets, and one business day for normal tickets.

@@ -1,0 +1,3 @@
+Invoice Processing Procedure
+
+Supplier invoices must include supplier details, invoice number, date, purchase reference, and itemized amounts. Finance verifies the details before payment approval.

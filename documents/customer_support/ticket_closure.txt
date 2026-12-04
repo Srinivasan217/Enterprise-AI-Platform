@@ -1,0 +1,3 @@
+Ticket Resolution and Closure
+
+Before closing a ticket, confirm the resolution, record actions taken, and communicate the outcome. Reopened tickets should retain their previous history.

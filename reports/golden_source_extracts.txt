@@ -1,0 +1,154 @@
+﻿
+========================================
+SOURCE: annual_leave_policy.txt
+========================================
+Annual Leave Policy
+
+Employees receive 20 days of annual leave per calendar year. Leave requests must be submitted through the HR portal at least five working days before the planned absence. Manager approval is required. Unused leave may be carried forward up to five days, subject to company policy.
+
+========================================
+SOURCE: casual_leave_policy.txt
+========================================
+Casual Leave Policy
+
+Employees receive six casual leave days annually. Casual leave is intended for personal matters and short-notice needs. Employees should notify their manager and obtain approval wherever practical.
+
+========================================
+SOURCE: sick_leave_policy.txt
+========================================
+Sick Leave Policy
+
+Employees receive 10 sick leave days annually. Employees should notify their manager as soon as possible when unable to work. Medical documentation may be requested for absences exceeding three consecutive working days.
+
+========================================
+SOURCE: employee_exit_process.txt
+========================================
+Employee Exit Process
+
+Employees leaving the organization must submit formal notice and complete the exit checklist. Managers coordinate knowledge transfer and asset return. IT disables system access according to the approved exit schedule. HR conducts an exit discussion and processes final documentation.
+
+========================================
+SOURCE: onboarding_policy.txt
+========================================
+Employee Onboarding Policy
+
+New employees complete identity verification, policy acknowledgement, system access setup, and role-specific orientation. Managers should assign a buddy and review progress during the first 30 days.
+
+========================================
+SOURCE: attendance_policy.txt
+========================================
+Attendance Policy
+
+Employees are expected to follow assigned working hours. Late arrivals and unexpected absences must be communicated to the reporting manager. Repeated attendance issues may be reviewed by HR.
+
+========================================
+SOURCE: performance_review.txt
+========================================
+Performance Review Process
+
+Performance reviews take place twice each year. Reviews consider objectives, quality of work, collaboration, communication, and development goals. Employees may provide self-assessments.
+
+========================================
+SOURCE: training_policy.txt
+========================================
+Employee Training Policy
+
+Employees may request job-related training through their manager. Training requests are evaluated based on role relevance, business need, availability, and budget.
+
+========================================
+SOURCE: interview_process.txt
+========================================
+Candidate Interview Process
+
+Recruiters coordinate structured interviews based on role requirements. Interviewers assess relevant skills, experience, communication, and problem-solving using consistent criteria. Feedback should be recorded promptly and supported by interview evidence.
+
+========================================
+SOURCE: candidate_data_handling.txt
+========================================
+Candidate Data Handling Policy
+
+Candidate resumes and interview records are confidential recruitment information. Access is limited to authorized hiring participants. Candidate information must be retained and disposed of according to the organization's approved data retention policy.
+
+========================================
+SOURCE: complaint_handling.txt
+========================================
+Customer Complaint Handling
+
+Support staff should acknowledge complaints, collect relevant details, investigate the issue, communicate progress, and document the resolution.
+
+========================================
+SOURCE: customer_feedback.txt
+========================================
+Customer Feedback Procedure
+
+Customer feedback is categorized by product, service, usability, and support experience. Recurring issues are shared with the relevant business team.
+
+========================================
+SOURCE: refund_policy.txt
+========================================
+Customer Refund Policy
+
+Refund requests must include the order reference and reason. Support verifies eligibility against the purchase terms and escalates exceptions to the finance team.
+
+========================================
+SOURCE: data_privacy.txt
+========================================
+Customer Data Privacy Procedure
+
+Customer information must only be accessed for legitimate business purposes. Sensitive information should not be included in unnecessary ticket notes.
+
+========================================
+SOURCE: expense_policy.txt
+========================================
+Employee Expense Policy
+
+Business expenses must be reasonable, supported by receipts, and submitted within 10 working days. Personal expenses are not reimbursable.
+
+========================================
+SOURCE: budget_control.txt
+========================================
+Department Budget Control
+
+Department managers monitor spending against approved budgets. Material variances require an explanation and may require additional authorization.
+
+========================================
+SOURCE: invoice_processing.txt
+========================================
+Invoice Processing Procedure
+
+Supplier invoices must include supplier details, invoice number, date, purchase reference, and itemized amounts. Finance verifies the details before payment approval.
+
+========================================
+SOURCE: payment_approval.txt
+========================================
+Payment Approval Policy
+
+Payments require appropriate supporting documentation and approval according to the company's authorization matrix. Payment details should be independently verified.
+
+========================================
+SOURCE: sales_process.txt
+========================================
+Sales Process Guide
+
+The sales process includes lead qualification, discovery, proposal preparation, negotiation, closure, and follow-up. Sales representatives must maintain accurate CRM records.
+
+========================================
+SOURCE: regional_sales.txt
+========================================
+Regional Sales Operations
+
+Regional managers monitor revenue, pipeline health, conversion rates, and customer acquisition. Monthly reports should identify trends and operational risks.
+
+========================================
+SOURCE: ticket_priority.txt
+========================================
+Support Ticket Priority Policy
+
+Critical tickets affect major business operations and require immediate escalation. High priority tickets affect important functions. Normal tickets are handled in the standard queue.
+
+========================================
+SOURCE: response_sla.txt
+========================================
+Customer Support Response SLA
+
+The target first response time is one hour for critical tickets, four business hours for high-priority tickets, and one business day for normal tickets.

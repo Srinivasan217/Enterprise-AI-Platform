@@ -1,0 +1,3 @@
+Department Budget Control
+
+Department managers monitor spending against approved budgets. Material variances require an explanation and may require additional authorization.

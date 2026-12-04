@@ -1,0 +1,21 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg17
+    container_name: enterprise-ai-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: enterprise_ai_platform
+      POSTGRES_USER: enterprise_user
+      POSTGRES_PASSWORD: enterprise_dev_password
+    ports:
+      - "5433:5432"
+    volumes:
+      - enterprise_ai_postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U enterprise_user -d enterprise_ai_platform"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  enterprise_ai_postgres_data:

@@ -1,0 +1,3 @@
+Sales Target Policy
+
+Quarterly sales targets are assigned by region and role. Managers review progress monthly and provide coaching where performance is below target.

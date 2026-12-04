@@ -1,0 +1,3 @@
+Lead Management Procedure
+
+New leads should be entered into the CRM with contact information, source, business requirement, and follow-up date. Duplicate leads should be merged.

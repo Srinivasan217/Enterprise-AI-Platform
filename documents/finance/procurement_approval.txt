@@ -1,0 +1,3 @@
+Procurement Approval Procedure
+
+Purchase requests must include the business purpose, estimated cost, supplier details, and budget owner. Approval is required before a purchase commitment is made. Exceptions must be documented.

@@ -1,0 +1,3 @@
+Vendor Reconciliation Procedure
+
+Finance compares vendor statements with recorded invoices and payments. Differences are investigated using invoice references, payment records, and credit notes. Unresolved discrepancies are documented and escalated to the finance manager.
