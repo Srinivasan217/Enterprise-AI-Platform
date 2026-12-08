@@ -1,6 +1,8 @@
 
 import { useCallback, useEffect, useState } from 'react'
 import './App.css'
+import MLPredictions from './MLPredictions'
+
 
 const API_URL = 'http://127.0.0.1:8000'
 
@@ -654,10 +656,19 @@ function App() {
           </button>
 
           <button
+            type="button"
             className={`nav-link ${page === 'activity' ? 'active' : ''}`}
             onClick={() => setPage('activity')}
           >
             ◷ Usage History
+          </button>  
+            <button
+              type="button"
+              className={`nav-link ${page === 'ml' ? 'active' : ''}`}
+              onClick={() => setPage('ml')}
+             >
+              ◉ ML Predictions
+          
           </button>
         </nav>
 
@@ -1311,7 +1322,13 @@ function App() {
             </section>
           </section>
         )}
-
+           {/* MACHINE LEARNING PREDICTIONS */}
+        {page === 'ml' && (
+          <MLPredictions
+            apiUrl={API_URL}
+            accessToken={accessToken}
+          />
+        )}
         {/* USAGE HISTORY */}
         {page === 'activity' && (
           <>
