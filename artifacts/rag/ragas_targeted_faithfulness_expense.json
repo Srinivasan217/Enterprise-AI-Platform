@@ -1,0 +1,18 @@
+{
+    "question": "What are the requirements for employee business expense claims?",
+    "metric": "faithfulness",
+    "evaluation_type": "targeted_concise_answer",
+    "original_full_answer_faithfulness": null,
+    "original_answer": "Based on the provided company documents, here are the requirements for employee business expense claims:\n\n**Expense Policy Requirements:**\n- Business expenses must be **reasonable**\n- Expenses must be **supported by receipts**\n- Claims must be **submitted within 10 working days**\n- **Personal expenses are not reimbursable**\n\n**Travel Policy Requirements:**\n- Business travel requires **manager approval before booking**\n- Employees should select **reasonable travel options**\n- Receipts must be submitted with expense claims\n- Claims must be submitted **within 10 working days**\n\n**Key Distinction:**\n- Annual leave and casual leave are separate from expense claim requirements\n- Expense claims relate to business costs incurred during work activities, not leave entitlements\n\n**Important Notes:**\n- All expense claims require appropriate supporting documentation\n- Payment approval follows the company's authorization matrix\n- Document type: Internal business reference (payment_approval.pdf, Page 1)\n\nThese requirements ensure proper documentation, timely submission, and compliance with company policies for business expense reimbursement.\n\nSources: expense_policy.txt, travel_policy.txt, payment_approval.pdf",
+    "evaluated_answer": "Business expenses must be reasonable.\nBusiness expenses must be supported by receipts.\nExpense claims must be submitted within 10 working days.\nPersonal expenses are not reimbursable.\nBusiness travel requires manager approval before booking.\nEmployees should select reasonable travel options.\nTravel expense claims must include receipts and be submitted\nwithin 10 working days.",
+    "retrieved_contexts": [
+        "Employee Expense Policy Business expenses must be reasonable, supported by receipts, and submitted within 10 working days. Personal expenses are not reimbursable.",
+        "Employee Travel Policy Business travel requires manager approval before booking. Employees should select reasonable travel options and submit receipts with expense claims within 10 working days.",
+        "Procurement Approval Procedure Purchase requests must include the business purpose, estimated cost, supplier details, and budget owner. Approval is required before a purchase commitment is made. Exceptions must be documented.",
+        "Payment Approval Policy Payments require appropriate supporting documentation and approval according to the company's authorization matrix. Payment details should be independently verified. Document type: Internal business reference"
+    ],
+    "score": 1.0,
+    "status": "success",
+    "error": null,
+    "methodology_note": "This score evaluates concise policy claims, not the complete original answer. It must not replace the original full-answer faithfulness score in the 25-question evaluation."
+}

@@ -25,6 +25,7 @@ def summarize_conversation(
     existing_summary,
     messages,
     conversation_id=None,
+    user_id=None,
 ):
     """
     Summarize older conversation messages and record token usage.
@@ -113,12 +114,13 @@ Rules:
     usage = data.get("usage") or {}
 
     save_token_usage(
-        conversation_id=conversation_id,
-        model=MODEL,
-        operation="conversation_summary",
-        prompt=prompt,
-        completion=summary,
-        api_usage=usage,
-    )
+    conversation_id=conversation_id,
+    model=MODEL,
+    operation="conversation_summary",
+    prompt=prompt,
+    completion=summary,
+    api_usage=usage,
+    user_id=user_id,
+)
 
     return summary

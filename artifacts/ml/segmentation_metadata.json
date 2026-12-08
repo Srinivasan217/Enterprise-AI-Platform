@@ -1,0 +1,48 @@
+{
+    "algorithm": "K-Means",
+    "selected_clusters": 8,
+    "selection_metric": "Silhouette Score",
+    "features": [
+        "age",
+        "monthly_spend",
+        "days_inactive",
+        "tenure_days"
+    ],
+    "cluster_metrics": [
+        {
+            "k": 2,
+            "inertia": 6495.759571179263,
+            "silhouette_score": 0.18605979316001692
+        },
+        {
+            "k": 3,
+            "inertia": 5560.279777558604,
+            "silhouette_score": 0.1778455367620358
+        },
+        {
+            "k": 4,
+            "inertia": 4813.052758221214,
+            "silhouette_score": 0.1920324202559143
+        },
+        {
+            "k": 5,
+            "inertia": 4282.691652176981,
+            "silhouette_score": 0.19537461113586144
+        },
+        {
+            "k": 6,
+            "inertia": 3888.166601476393,
+            "silhouette_score": 0.19779831260721978
+        },
+        {
+            "k": 7,
+            "inertia": 3534.2959065615782,
+            "silhouette_score": 0.20582017986121412
+        },
+        {
+            "k": 8,
+            "inertia": 3196.30158588538,
+            "silhouette_score": 0.2139145927897606
+        }
+    ]
+}

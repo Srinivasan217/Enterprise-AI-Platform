@@ -1,0 +1,28 @@
+﻿{
+    "evaluation":  "RAGAS",
+    "question_count":  25,
+    "evaluation_model":  "nvidia/nemotron-3.5-lightning-30b-a3b",
+    "embedding_model":  "sentence-transformers/all-MiniLM-L6-v2",
+    "metrics":  {
+                    "faithfulness":  {
+                                         "average":  0.8903,
+                                         "successful":  24,
+                                         "failed":  1
+                                     },
+                    "answer_relevancy":  {
+                                             "average":  0.8565,
+                                             "successful":  25,
+                                             "failed":  0
+                                         },
+                    "context_precision":  {
+                                              "average":  1,
+                                              "successful":  25,
+                                              "failed":  0
+                                          },
+                    "context_recall":  {
+                                           "average":  1,
+                                           "successful":  25,
+                                           "failed":  0
+                                       }
+                }
+}

@@ -1,0 +1,39 @@
+{
+    "best_model": "Ridge Regression",
+    "target": "monthly_spend",
+    "features": [
+        "age",
+        "country",
+        "region",
+        "signup_date",
+        "subscription_type",
+        "capital",
+        "world_region",
+        "population",
+        "tenure_days"
+    ],
+    "selection_metric": "RMSE",
+    "metrics": [
+        {
+            "model": "Linear Regression",
+            "MAE": 1429.3609400094324,
+            "MSE": 3178946.2511214707,
+            "RMSE": 1782.9599690182251,
+            "R2": 0.004547455890847263
+        },
+        {
+            "model": "Ridge Regression",
+            "MAE": 1429.351687442771,
+            "MSE": 3178863.0197875975,
+            "RMSE": 1782.9366280907454,
+            "R2": 0.004573518880438332
+        },
+        {
+            "model": "Lasso Regression",
+            "MAE": 1429.36370772299,
+            "MSE": 3178945.6174341072,
+            "RMSE": 1782.959791311657,
+            "R2": 0.004547654323173167
+        }
+    ]
+}

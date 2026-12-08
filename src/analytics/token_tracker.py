@@ -16,7 +16,6 @@ def estimate_tokens(text, model):
 
     return len(encoding.encode(text or ""))
 
-
 def save_token_usage(
     conversation_id,
     model,
@@ -24,6 +23,7 @@ def save_token_usage(
     prompt,
     completion,
     api_usage=None,
+    user_id=None,
 ):
     """
     Save actual NVIDIA token usage when available.
@@ -56,6 +56,7 @@ def save_token_usage(
     try:
         record = TokenUsage(
             conversation_id=conversation_id,
+            user_id=int(user_id) if user_id is not None else None,
             model=model,
             operation=operation,
             prompt_tokens=prompt_tokens,

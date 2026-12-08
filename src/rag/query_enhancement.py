@@ -22,7 +22,7 @@ MODEL = os.getenv(
 API_URL = "https://integrate.api.nvidia.com/v1/chat/completions"
 
 
-def call_nvidia(prompt, operation, conversation_id=None):
+def call_nvidia(prompt, operation, conversation_id=None,user_id=None,):
     if not API_KEY:
         raise ValueError("NVIDIA_API_KEY is missing.")
 
@@ -58,19 +58,20 @@ def call_nvidia(prompt, operation, conversation_id=None):
     # Save actual NVIDIA usage, or estimated usage if unavailable.
     usage = data.get("usage") or {}
 
+
     save_token_usage(
         conversation_id=conversation_id,
         model=MODEL,
         operation=operation,
         prompt=prompt,
         completion=answer,
-        api_usage=usage
+        api_usage=usage,
+        user_id=user_id,
     )
-
     return answer
 
 
-def rewrite_query(query, conversation_id=None):
+def rewrite_query(query, conversation_id=None, user_id=None):
     prompt = f"""
 Rewrite this enterprise knowledge-base question
 as a concise search query.
@@ -84,11 +85,12 @@ Question: {query}
     return call_nvidia(
         prompt,
         operation="query_rewrite",
-        conversation_id=conversation_id
+        conversation_id=conversation_id,
+        user_id=user_id,
     )
 
 
-def generate_hyde_document(query, conversation_id=None):
+def generate_hyde_document(query, conversation_id=None, user_id=None):
     prompt = f"""
 Write a short hypothetical knowledge-base passage
 that could answer this enterprise question.
@@ -102,7 +104,8 @@ Question: {query}
     return call_nvidia(
         prompt,
         operation="hyde_generation",
-        conversation_id=conversation_id
+        conversation_id=conversation_id,
+        user_id=user_id,
     )
 
 

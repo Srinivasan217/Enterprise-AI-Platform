@@ -1,0 +1,6 @@
+{
+    "total_questions": 25,
+    "retrieval_success_rate": 1.0,
+    "average_expected_term_coverage": 0.9971,
+    "evaluation_method": "Hybrid retrieval and lexical expected-answer term coverage. Not a semantic faithfulness score."
+}

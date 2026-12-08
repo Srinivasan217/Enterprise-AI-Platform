@@ -114,6 +114,7 @@ def generate_grounded_answer(
     conversation_history=None,
     conversation_summary=None,
     conversation_id=None,
+    user_id=None,
 ):
     if not results:
         return NO_INFO_MESSAGE
@@ -240,6 +241,7 @@ ANSWER:
         prompt=system_prompt + "\n\n" + prompt,
         completion=answer,
         api_usage=usage,
+        user_id=user_id,
     )
 
     validate_citations(answer, allowed_citations)
@@ -252,6 +254,7 @@ def advanced_rag(
     conversation_history=None,
     conversation_summary=None,
     conversation_id=None,
+    user_id=None,
 ):
     if not API_KEY:
         raise ValueError("NVIDIA_API_KEY is missing.")
@@ -289,13 +292,13 @@ def advanced_rag(
     print("\nSTEP 1: QUERY REWRITING")
 
     rewritten = rewrite_query(retrieval_query, 
-                conversation_id=conversation_id)
+                conversation_id=conversation_id,user_id=user_id,)
     print(rewritten)
 
     print("\nSTEP 2: HYDE GENERATION")
 
     hyde = generate_hyde_document(retrieval_query,
-                        conversation_id=conversation_id,)
+                        conversation_id=conversation_id,user_id=user_id,)
     print("Hypothetical document generated.")
 
     search_engine = HybridSearch()
@@ -361,7 +364,8 @@ def advanced_rag(
             conversation_history,
             conversation_summary,
             conversation_id,
-        )
+            user_id,
+            )
 
         print("Citation validation: PASSED")
 

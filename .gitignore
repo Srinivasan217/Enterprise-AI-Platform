@@ -1,31 +1,80 @@
+
 # Python
-venv/
 __pycache__/
 *.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
 .pytest_cache/
-.ipynb_checkpoints/
+.mypy_cache/
+.ruff_cache/
 
-# Environment secrets
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
 
-# Data files
-*.db
-*.sqlite3
+# Backup files
+*.bak
+*.backup
+*.old
+*.tmp
+*.swp
+*.orig
+*~
+backup/
+backups/
+_backup/
+*_backup/
 
-# Generated data and artifacts
-data/raw/
-data/processed/
-data/external/
-models/
-artifacts/
+# Logs
+*.log
+logs/
 
-# Keep source folders even if generated files are ignored
-!data/raw/.gitkeep
-!data/processed/.gitkeep
+# IDE
+.vscode/
+.idea/
 
-# OS and editor
+# OS files
 .DS_Store
 Thumbs.db
-.vscode/
+desktop.ini
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Test and coverage
+.coverage
+htmlcov/
+
+# Local databases and generated storage
+*.sqlite
+*.sqlite3
+*.db
+# Database backups
+*.dump
+*.sql
+# Large model weights (keep configuration and tokenizer files)
+models/distilbert_ticket_classifier/model.safetensors
+
+# Local vector database and cached wheels
+artifacts/rag/qdrant_db/
+artifacts/ragas_wheels/
+
+# Local backups and database exports
+*_backup.*
+app/api_backup_*.py
+src/database/*backup*.py
+*.dump
+*.sql
+# Files pending privacy review
+artifacts/document_analysis/candidate_analysis.json
+artifacts/rag/chunks.jsonl
+artifacts/rag/ragas_retry_errors.csv
