@@ -336,8 +336,17 @@ def advanced_rag(
         print(
             f"Unique retrieval candidates: {len(combined)}"
         )
+        print("\nDEBUG: ALL RETRIEVED CANDIDATES")
 
-        print("\nSTEP 4: CROSS-ENCODER RERANKING")
+        for result in combined:
+            print(
+               f"Source: {result['source']} | "
+               f"Category: {result.get('category')} | "
+               f"Chunk ID: {result['chunk_id']}"
+            )
+            print(f"Text: {result['text'][:250]}")
+            print("-" * 70)
+            print("\nSTEP 4: CROSS-ENCODER RERANKING")
 
         reranked = reranker.rerank(
             retrieval_query,
@@ -352,7 +361,15 @@ def advanced_rag(
         final_results = final_results[:5]
 
         print("Final source documents:")
+        print("\nDEBUG: FINAL RERANKED RESULTS")
 
+        for result in final_results:
+            print(
+                f"Source: {result['source']} | "
+                f"Score: {result.get('rerank_score')}"
+              )
+            print(f"Text: {result['text'][:250]}")
+            print("-" * 70)
         for result in final_results:
             print("-", result["source"])
 
